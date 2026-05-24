@@ -1,0 +1,7 @@
+/target
+/data
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
